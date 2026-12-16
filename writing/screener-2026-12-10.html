@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=15">
+<link rel="stylesheet" href="../styles.css?v=16">
 </head>
 <body>
 <div id="maple-mirrored-wave" aria-hidden="true"><canvas id="scene-canvas"></canvas></div>
@@ -28,6 +28,17 @@
   <a href="../index.html#writing" class="back-link">← All writing</a>
   <p class="article-meta"><span>Dec 10, 2026</span><span>·</span><span>Research screener</span></p>
   <h1>GRACE, SuSi-RAG, Auditable Financial Knowledge Graphs, EB-GAD, Patient Record Linkage, IKO-Auto, CoworkerBench, HOT-GNN, KG-R1, Ontology-RAG, ForesightRAG, Silent Configuration Drift in GraphRAG, MedExtractor Liquid, GraphRAG versus Vector RAG, MASH, G-GBM</h1>
+  <div class="listen-bar">
+    <button id="listenBtn" type="button">▶ Listen to this article</button>
+    <button id="listenStop" type="button" hidden>Stop</button>
+    <select id="listenRate" aria-label="Narration speed">
+      <option value="0.9">0.9x</option>
+      <option value="1" selected>1x</option>
+      <option value="1.15">1.15x</option>
+      <option value="1.3">1.3x</option>
+    </select>
+    <span class="listen-status" id="listenStatus"></span>
+  </div>
   <p>Sixteen papers stood out this month. The through line is not a new model. It is evidence discipline: whether retrieved evidence is sufficient, whether graph expansion helps or interferes, whether provenance survives, whether a fraud graph method respects imbalance and heterophily, and whether an agent knows where its authority ends.</p>
 
   <h2>1. GRACE: Controlled Evidence Interventions for Diagnosing and Improving Knowledge Integration in GraphRAG <span style="font-size:15px;color:var(--text-faint)">(arXiv 2611.27350, Nov 20, 2026)</span></h2>
@@ -137,5 +148,6 @@
   <p>© 2026 Art Yalovenko · Built by hand, shipped with intent.</p>
 </footer>
 <script src="../autumn-bg.js?v=3"></script>
+<script src="listen.js?v=1"></script>
 </body>
 </html>
