@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=14">
+<link rel="stylesheet" href="../styles.css?v=16">
 </head>
 <body>
 <div id="maple-mirrored-wave" aria-hidden="true"><canvas id="scene-canvas"></canvas></div>
@@ -28,6 +28,17 @@
   <a href="../index.html#writing" class="back-link">← All writing</a>
   <p class="article-meta"><span>Nov 15, 2026</span><span>·</span><span>Research screener</span></p>
   <h1>Agentic Claim Denial Analysis, Tool-Augmented UMLS Entity Linking, Efficient Money Laundering Detection</h1>
+  <div class="listen-bar">
+    <button id="listenBtn" type="button">▶ Listen to this article</button>
+    <button id="listenStop" type="button" hidden>Stop</button>
+    <select id="listenRate" aria-label="Narration speed">
+      <option value="0.9">0.9x</option>
+      <option value="1" selected>1x</option>
+      <option value="1.15">1.15x</option>
+      <option value="1.3">1.3x</option>
+    </select>
+    <span class="listen-status" id="listenStatus"></span>
+  </div>
   <p>Here is what stood out this week: three papers that sit close to the work itself. One is a multi-agent system for claim denial analysis with a HIPAA compliance agent in the loop. One is an agent that links biomedical mentions against UMLS by calling ontology tools instead of trusting embedding similarity. One reframes fraud detection as a ranking problem under a hard investigation budget. One paper from this week's screener is cut under the no-repeat rule: ArcRAG was covered in depth on November 10, and this week's email adds detail rather than a new result, the Explorer ablation showing 15 to 39 EM points gained on schema-guided graphs and 12 to 32 on open-IE graphs, with the best configurations near 88 percent and 74 percent EM at five retries and five passes.</p>
 
   <h2>1. Agentic AI for Healthcare Claim Denial Analysis: A Policy-Grounded Framework for Privacy Preservation <span style="font-size:15px;color:var(--text-faint)">(arXiv, Nov 2026)</span></h2>
@@ -59,5 +70,6 @@
   <p>© 2026 Art Yalovenko · Built by hand, shipped with intent.</p>
 </footer>
 <script src="../autumn-bg.js?v=3"></script>
+<script src="listen.js?v=1"></script>
 </body>
 </html>
