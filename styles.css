@@ -375,3 +375,10 @@ footer {
   .article .glass-panel { padding: 32px 24px; }
   .section { padding: 60px 0; }
 }
+
+/* LISTEN NARRATION */
+.listen-bar{display:flex;gap:10px;align-items:center;margin:0 0 28px;flex-wrap:wrap}
+.listen-bar button{font:inherit;font-size:14px;padding:8px 16px;border-radius:999px;border:1px solid rgba(63,124,138,.45);background:rgba(255,255,255,.55);color:var(--ink);cursor:pointer}
+.listen-bar button:hover{background:rgba(63,124,138,.12)}
+.listen-bar select{font:inherit;font-size:14px;padding:7px 10px;border-radius:999px;border:1px solid rgba(63,124,138,.45);background:rgba(255,255,255,.55);color:var(--ink)}
+.listen-status{font-size:13px;color:var(--text-faint)}
