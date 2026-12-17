@@ -5,11 +5,19 @@
   if(!('speechSynthesis' in window)){btn.disabled=true;status.textContent='Narration is not supported in this browser.';return;}
   var chunks=[], idx=0, playing=false;
   function build(){
-    var nodes=document.querySelectorAll('.article h1, .article h2, .article p, .article li');
+    var nodes=document.querySelectorAll('.article h1, .article h2, .article h3, .article p, .article li, .article blockquote, .article tr');
     chunks=[];
     nodes.forEach(function(n){
       if(n.closest('.listen-bar'))return;
-      var text=n.innerText.trim();
+      // A paragraph inside a list item or blockquote is already part of
+      // that item's text; reading both would say it twice.
+      if(n.tagName==='P' && (n.closest('li') || n.closest('blockquote')))return;
+      var text;
+      if(n.tagName==='TR'){
+        text=Array.prototype.map.call(n.querySelectorAll('th, td'),function(c){return c.innerText.trim();}).filter(Boolean).join(', ');
+      }else{
+        text=n.innerText.trim();
+      }
       if(!text)return;
       text.split(/(?<=[.!?])\s+/).forEach(function(s){if(s.trim())chunks.push(s.trim());});
     });
